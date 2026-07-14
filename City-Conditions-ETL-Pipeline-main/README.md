@@ -95,4 +95,5 @@ No API keys or paid services required.
 
 ---
 
-*Built by Andre Felix - Data updated daily via GitHub Actions*
+
+
